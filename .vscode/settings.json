@@ -1,0 +1,8 @@
+{
+  "dart.flutterRunAdditionalArgs": [
+    "-d",
+    "edge",
+    "--web-port",
+    "7357"
+  ]
+}

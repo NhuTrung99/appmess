@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1057731349483",
+    "project_id": "appmess-7eae8",
+    "storage_bucket": "appmess-7eae8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057731349483:android:bcf1d8401e80a428cd67ae",
+        "android_client_info": {
+          "package_name": "com.example.appmess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKvbC_ovYn_eVedk-QANmoUB33p-l08q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

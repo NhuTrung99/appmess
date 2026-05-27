@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Web (Edge)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "edge",
+      "args": [
+        "--web-port",
+        "7357"
+      ]
+    },
+    {
+      "name": "Flutter Web (Edge, Profile)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "deviceId": "edge",
+      "args": [
+        "--web-port",
+        "7357"
+      ]
+    }
+  ]
+}
